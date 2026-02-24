@@ -12,4 +12,7 @@ updates:
       - "/dir2"
     schedule:
       interval: "daily"
-
+    commit-message:
+      signoff-details:
+        user: "dependabot[bot]"
+        email: "49699333+dependabot[bot]@users.noreply.github.com"
